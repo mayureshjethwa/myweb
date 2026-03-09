@@ -1,0 +1,104 @@
+<html>
+<body style="text-align:center; margin-top:50px; background-color: beige;">
+    <div id="q1">
+        <h1>Do you really want to know about me… or did you click by mistake? 🤔</h1>
+        <p style="background-color: rgb(226, 92, 43); font-size: 200%;">If you don’t want to know about me, congratulations… you just skipped the best season of this series 🤡📺</p>
+        <button onclick="goTo('q1','q2')">Yes</button> 
+        <br><br>
+        <img src="minion.jpg" width="600">
+    </div>
+    <div id="q2" style="display:none;">
+        <h1>Are you mentally prepared to handle this much awesomeness? 😎   </h1>
+        <button onclick="goTo('q2','q3')">yes</button> 
+        <br><br>
+        <img src="shinchan.png">
+    </div>
+    <div id="q3" style="display:none;">
+        <h1>Okay jokes aprat seriously you want to know about me</h1>
+        <img src="shin.jpg" width="800">
+        <br><br>
+        <button onclick="goTo('q3','yesEnd')">yes</button>
+        <button onclick="goTo('q3','noEnd')">No</button>
+    </div>
+    <div id="yesEnd" style="display:none;">
+        <h1>I know you are obsessed with me thats why you are so eager to know😉😉😙🤗🤗 Click on yes my very own sasaeng(In case if you dont know what is sasaeng here is the link to know more about saseng)
+        </h1>
+        <img src="salman.avif" width="800">
+        <br><br>
+        <button onclick="goTo('yesEnd','q4')">Yes</button>
+ <br> <br>
+        <a href="https://en.wikipedia.org/wiki/Sasaeng_fan">Click here Sasaeng😂🤣😘</a>
+    </div>
+    <div id="noEnd" style="display: none;">
+        <h1>Chup chapp wapas pichhae jaakae yes click kijiyaee warna 🔪🔪🔪🔪🔪</h1>
+        <img src="monkey.png" width="500">
+    </div>
+    <div id="q4" style="display:none;">
+        <h1>Want to know what I study? Don’t worry, even I’m still figuring it out 🤓</h1>
+        <img src="nobita.jpg">
+        <br><br>
+        <button onclick="goTo('q4','yesAge')">Hell yeah baby</button>
+        <button onclick="goTo('q4','noAge')">Umm Maybe maybe not</button>
+    </div>
+    <div id="yesAge" style="display:none;">
+        <h1>So i am in first year of BSc.IT in wilson college</h1> 
+        <h1>here are the links to all the study material you will require in sem 2</h1>
+        <h1> thank me later</h1>
+        <img src="luffy.jpg" width="800">
+        <br><br>
+        <a href="https://drive.google.com/drive/folders/1CTCKmnIOi0cdLBXR8HnEff4d-z1Rne4t?usp=sharing">BSc IT - Sem 2 Study Material</a>
+        <br>    
+    </div>
+    <div id="noAge" style="display: none;">
+        <h1>Ek joke sunogae app</h1>
+        <img src="zenitsu.jpg" width="400">
+        <br><br>
+        <button onclick="goTo('noAge','q5')">Yes</button>
+    </div>
+    <div id="q5" style="display: none;">
+        <h1>there is a plane going with 504 briks and one fells down</h1>
+        <h1>how do you put a elephant inside a fridge ???</h1>
+        <button onclick="goTo('q5','q6')">Passssssss</button>
+        <br><br>
+        <img src="thinking-black.gif" width="40%">
+    </div>
+    <div id="q6" style="display: none;">
+        <h1>You Open the fridge pick the elephant and put it inside the fridge</h1>
+        <h1> Now how do you put a giraffe inside a fridge?????</h1>
+        <button onclick="goTo('q6','q7')">Passsssssss😂😂</button>
+        <br><br>
+        <img src="black-black-dude.gif" width="40%">
+    </div> 
+    <div id="q7" style="display:none;">
+        <h1>First you remove the elephant and then put the giraffe inside the fridge</h1>
+        <h1>so there is party going on in the jungle and all the animals are invited in the party who is not there??????</h1>
+        <button onclick="goTo('q7','q8')">Passssssss</button>
+        <br><br>
+        <img src="laugh.gif" width="40%">
+    </div>
+    <div id="q8" style="display: none;">
+        <h1>The giraffe is not in the party</h1>
+        <h1>A girl walks past a lake full of crocodiles, yet nothing happens to her—why is that?</h1>
+        <button onclick="goTo('q8','q9')">passssssssssss</button>
+        <br><br>
+        <img src="laughing-minion.gif" width="40%">
+    </div>
+    <div id="q9" style="display:none">
+        <h1> Coz all the crocodiles are in the party</h1>
+        <h1> But still the girl dies even after crosing the river why ?????????</h1>
+        <button onclick="goTo('q9','q10')">Here comes the Showdown</button>
+        <br><br>
+        <img src="salman-khan-laugh.gif" width="40%">
+    </div>
+    <di id="q10" style="display: none;">
+        <h1>The brick fell from the aeroplane on her head😂😂😂🤣🤣🤣🤣🤣</h1>
+        <img src="greasestain.gif" width="40%">
+    </div>
+    <script>
+        function goTo(current,Next) {
+            document.getElementById(current).style.display="none";
+            document.getElementById(Next).style.display="block";
+        }
+        </script>
+</body>
+</html>
